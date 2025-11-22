@@ -1,0 +1,40 @@
+.navbar {
+  position: absolute;   /* sits on top of the background image */
+  top: 20px;            /* small space from top */
+  right: 40px;          /* keep navbar on the right side */
+  display: flex;
+  gap: 25px;
+  align-items: center;
+  z-index: 10;          /* ensure navbar stays above background */
+  background: transparent;  /* DON'T affect the background */
+}
+
+.nav-links {
+  display: flex;
+  gap: 35px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.logo {
+  color: white;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.phone span {
+  color: white;
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+.phone h3 {
+  color: white;
+  font-size: 16px;
+  margin: 0;
+}
